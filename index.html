@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ember & Olive - Premium dining experience">
+    <title>EMBER & OLIVE | Fine Dining</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">E<span>&</span>O</div>
+        <p>PREPARING YOUR EXPERIENCE</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">EMBER <span>&</span> OLIVE</a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#reservation" class="nav-reserve">Reserve a Table</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <p class="eyebrow">WELCOME TO EMBER & OLIVE</p>
+                <h1>Where Every<br><em>Moment</em> Matters.</h1>
+                <p class="hero-description">
+                    A beautiful blend of flavour, atmosphere and unforgettable dining.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-gold">Explore Our Menu</a>
+                    <a href="#reservation" class="btn btn-outline">Book a Table</a>
+                </div>
+            </div>
+            <div class="hero-bottom">GOOD FOOD. GOOD MOOD. GREAT MEMORIES.</div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Elegant restaurant dining">
+                <div class="image-label">EST. 2018</div>
+            </div>
+
+            <div class="about-content reveal">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>A Passion for<br><em>Exceptional Food.</em></h2>
+                <p>
+                    At Ember & Olive, we believe great food brings people together.
+                    Our kitchen combines fresh ingredients, thoughtful preparation
+                    and a love for unforgettable flavours.
+                </p>
+                <p>
+                    From intimate dinners to special celebrations, every visit is
+                    designed to feel special.
+                </p>
+                <a href="#reservation" class="text-link">Discover Our Experience →</a>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="menu-section section" id="menu">
+            <div class="section-heading reveal">
+                <p class="eyebrow">TASTE THE DIFFERENCE</p>
+                <h2>Our Signature <em>Menu</em></h2>
+                <p>Carefully crafted dishes made with love.</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starter">Starters</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="dessert">Desserts</button>
+                <button class="filter-btn" data-filter="drink">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="menu-card reveal" data-category="starter">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Fresh salad">
+                    <div class="menu-info">
+                        <div class="menu-title"><h3>Garden Fresh Salad</h3><span>₹249</span></div>
+                        <p>Fresh greens, seasonal vegetables and house dressing.</p>
+                        <small>STARTER</small>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-category="starter">
+                    <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80" alt="Crispy chicken">
+                    <div class="menu-info">
+                        <div class="menu-title"><h3>Crispy Chicken Bites</h3><span>₹329</span></div>
+                        <p>Golden crispy chicken with signature dipping sauce.</p>
+                        <small>STARTER</small>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-category="main">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80" alt="Steak dinner">
+                    <div class="menu-info">
+                        <div class="menu-title"><h3>Herb Grilled Steak</h3><span>₹699</span></div>
+                        <p>Perfectly grilled with herbs and seasonal sides.</p>
+                        <small>MAIN COURSE</small>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-category="main">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Pasta">
+                    <div class="menu-info">
+                        <div class="menu-title"><h3>Creamy Italian Pasta</h3><span>₹399</span></div>
+                        <p>Rich creamy sauce with parmesan and fresh herbs.</p>
+                        <small>MAIN COURSE</small>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="Ice cream dessert">
+                    <div class="menu-info">
+                        <div class="menu-title"><h3>Chocolate Delight</h3><span>₹199</span></div>
+                        <p>Decadent chocolate dessert with creamy ice cream.</p>
+                        <small>DESSERT</small>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-category="drink">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80" alt="Fresh drink">
+                    <div class="menu-info">
+                        <div class="menu-title"><h3>Fresh Citrus Cooler</h3><span>₹149</span></div>
+                        <p>A refreshing blend of citrus and mint.</p>
+                        <small>DRINK</small>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="experience">
+            <div class="experience-overlay"></div>
+            <div class="experience-content reveal">
+                <p class="eyebrow">MORE THAN JUST A MEAL</p>
+                <h2>Made with Passion.<br><em>Served with Love.</em></h2>
+                <a href="#reservation" class="btn btn-gold">Experience It Yourself</a>
+            </div>
+        </section>
+
+        <!-- REVIEWS -->
+        <section class="reviews section" id="reviews">
+            <div class="section-heading reveal">
+                <p class="eyebrow">KIND WORDS</p>
+                <h2>What Our Guests <em>Say</em></h2>
+            </div>
+
+            <div class="review-grid">
+                <div class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Beautiful ambience, delicious food and wonderful service. Definitely coming back!"</p>
+                    <h4>Alex Morgan</h4>
+                    <small>REGULAR GUEST</small>
+                </div>
+
+                <div class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"One of the best dining experiences. Every dish was presented beautifully."</p>
+                    <h4>Sarah Wilson</h4>
+                    <small>FOOD LOVER</small>
+                </div>
+
+                <div class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"A perfect place for a special dinner. The atmosphere is simply amazing."</p>
+                    <h4>Daniel James</h4>
+                    <small>HAPPY CUSTOMER</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery-section section" id="gallery">
+            <div class="section-heading reveal">
+                <p class="eyebrow">A GLIMPSE INSIDE</p>
+                <h2>Our <em>Gallery</em></h2>
+            </div>
+
+            <div class="gallery-grid">
+                <img class="reveal" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant interior">
+                <img class="reveal" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" alt="Restaurant table">
+                <img class="reveal" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Fine dining">
+                <img class="reveal" src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=800&q=80" alt="Food presentation">
+            </div>
+        </section>
+
+        <!-- RESERVATION -->
+        <section class="reservation section" id="reservation">
+            <div class="reservation-content reveal">
+                <p class="eyebrow">YOUR TABLE IS WAITING</p>
+                <h2>Reserve Your <em>Experience.</em></h2>
+                <p>Make your next moment memorable. Book your table today.</p>
+
+                <form id="reservationForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Your phone number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <select id="time" required>
+                                <option value="">Choose time</option>
+                                <option>12:00 PM</option>
+                                <option>1:00 PM</option>
+                                <option>2:00 PM</option>
+                                <option>6:00 PM</option>
+                                <option>7:00 PM</option>
+                                <option>8:00 PM</option>
+                                <option>9:00 PM</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6+">6+ Guests</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold submit-btn">
+                        Reserve via WhatsApp →
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <a href="#home" class="logo">EMBER <span>&</span> OLIVE</a>
+                <p>Good food. Good mood. Great memories.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#gallery">Gallery</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Visit Us</h4>
+                <p>123 Culinary Street</p>
+                <p>Chennai, Tamil Nadu</p>
+                <p>Open Daily: 12 PM – 10 PM</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <p>+91 98765 43210</p>
+                <p>hello@emberandolive.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 EMBER & OLIVE. All Rights Reserved.</p>
+            <a href="#home">BACK TO TOP ↑</a>
+        </div>
+    </footer>
+
+    <a href="#" class="whatsapp-float" id="whatsappBtn" target="_blank" rel="noopener" aria-label="Contact on WhatsApp">✆</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
