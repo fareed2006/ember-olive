@@ -18,9 +18,6 @@ A modern, responsive restaurant website designed to showcase restaurant details,
 - CSS3
 - JavaScript
 
-## 🚀 Live Demo
-
-**Website:** Add your Vercel URL here
 
 ## 💻 Run Locally
 
@@ -42,6 +39,4 @@ Frontend Website Demo
 
 Made by **MadeItByFareed**
 
----
 
-*This project is a frontend demonstration website. Features requiring a backend or database are not included unless separately implemented.*
